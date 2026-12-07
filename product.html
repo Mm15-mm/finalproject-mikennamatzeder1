@@ -1,102 +1,190 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product | Kendra Scott</title>
-    <link rel="icon" href="images/favicon.png">
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cora Sunglasses | Kendra's Eyes</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-        <div class="wrap header-row">
-            <a href="index.html">
-                <img src="images/logo.png" alt="Kendra Scott home"
-                     width="56" height="56">
-            </a>
-            <nav aria-label="Main navigation">
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="product.html" aria-current="page">Product</a></li>
-                </ul>
-            </nav>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+
+      <a class="brand-mark" href="index.html">
+        <img src="images/logo.png" alt="Kendra's Eyes" width="46" height="46">
+      </a>
+
+      <button class="menu-toggle" type="button"
+        aria-expanded="false" aria-controls="main-nav">
+        Menu
+      </button>
+
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html" aria-current="page">Jewelry</a></li>
+          <li><a href="product.html">New</a></li>
+          <li><a href="product.html">Fine Jewelry</a></li>
+          <li><a href="product.html">Sale</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main" class="product-main">
+
+    <section class="product-grid">
+
+      <div class="product-gallery">
+        <img src="images/product-1.jpg"
+          alt="Cora sunglasses shown from the front">
+
+        <img src="images/product-2.jpg"
+          alt="Model wearing Cora sunglasses">
+
+        <img src="images/product-detail.jpg"
+          alt="Close-up of Cora sunglasses">
+      </div>
+
+      <div class="product-summary">
+
+        <h1>Cora Sunglasses</h1>
+
+        <p class="price">$169.99</p>
+
+        <div class="color-choice">
+          <span>Color</span>
+          <span>Yellow Gold</span>
         </div>
-    </header>
 
-    <main id="main" tabindex="-1">
-        <section class="section wrap columns">
-            <div class="gallery">
-                <img src="images/product-1.jpg" width="900" height="900"
-                     alt="Cora sunglasses, gold aviators with chain-link temples">
-                <img src="images/product-2.jpg" width="900" height="900"
-                     alt="Woman wearing Cora sunglasses">
-            </div>
-            <div>
-                <h1>Cora Sunglasses</h1>
-                <p class="price">$169.99</p>
-                <form id="cart-form">
-                    <label for="quantity">Quantity</label>
-                    <input id="quantity" type="number" value="1" min="1" required>
-                    <button class="button" type="submit">Add to cart</button>
-                    <p id="cart-status" role="status">Demo cart: 0 items</p>
-                </form>
+        <div class="swatches" aria-label="Available color options">
+          <button type="button" class="swatch blush"
+            aria-label="Blush color" aria-pressed="false"></button>
 
-                <section aria-labelledby="details-heading">
-                    <h2 id="details-heading">Product details</h2>
-                    <div class="tab-buttons">
-                        <button type="button" class="tab-button tab-active"
-                                data-tab="overview" aria-controls="overview"
-                                aria-pressed="true">Overview</button>
-                        <button type="button" class="tab-button"
-                                data-tab="features" aria-controls="features"
-                                aria-pressed="false">Features</button>
-                    </div>
-                    <div class="tab-panel" id="overview">
-                        <h3>Designer’s Notes</h3>
-                        <p>Elegant yet edgy, our Cora sunglasses are ready to be your new go-to navigators. Each temple offers a unique (and oh-so-chic!) take on our Elisa silhouette, showcased in the style of link-and-chain jewelry. Complete with delicately etched metal detailing and gradient-tinted lenses, these shades are sure to have all eyes on you.</p>
-                    </div>
-                    <div class="tab-panel" id="features">
-                        <ul>
-                            <li>Frame material: Stainless Steel</li>
-                            <li>Lens material: Plastic</li>
-                            <li>Lens color: Gradient Brown</li>
-                            <li>Silhouette: Tear Drop</li>
-                            <li>Measurements: 61mm Eye Size, 16mm Bridge, 140mm Temple</li>
-                            <li>Marketing size: XL</li>
-                            <li>UV protection: 100% UV</li>
-                        </ul>
-                    </div>
-                </section>
+          <button type="button" class="swatch black"
+            aria-label="Black color" aria-pressed="false"></button>
 
-                <section aria-labelledby="faq-heading">
-                    <h2 id="faq-heading">Frequently asked questions</h2>
-                    <button type="button" class="faq-question"
-                            aria-controls="answer-one" aria-expanded="false">
-                        [Question 1]
-                    </button>
-                    <div class="faq-answer" id="answer-one"><p>[Answer 1]</p></div>
-                    <button type="button" class="faq-question"
-                            aria-controls="answer-two" aria-expanded="false">
-                        [Question 2]
-                    </button>
-                    <div class="faq-answer" id="answer-two"><p>[Answer 2]</p></div>
-                </section>
-            </div>
+          <button type="button" class="swatch brown"
+            aria-label="Brown color" aria-pressed="true"></button>
+        </div>
+
+        <form id="cart-form">
+
+          <label for="quantity">Quantity</label>
+
+          <input id="quantity" name="quantity"
+            type="number" min="1" max="99"
+            step="1" value="1" required>
+
+          <button class="button add-button" type="submit">
+            Add to Bag
+          </button>
+
+          <p id="cart-status" role="status" aria-live="polite">
+            Demo cart: 0 items
+          </p>
+
+        </form>
+
+        <section class="product-copy">
+          <h2>Designer's Notes</h2>
+
+          <p>
+            [Write an original product description here.
+            Mention the frame style, materials, lens tint,
+            and design details after verifying the information.]
+          </p>
         </section>
-    </main>
 
-    <footer class="site-footer">
-        <nav class="wrap" aria-label="Footer navigation">
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="product.html" aria-current="page">Product</a></li>
-            </ul>
-        </nav>
-    </footer>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
-    <script src="js/script.js" defer></script>
+        <section class="product-copy">
+          <h2>Details</h2>
+
+          <dl class="details-list">
+
+            <dt>Frame Material</dt>
+            <dd>Stainless Steel</dd>
+
+            <dt>Lens Material</dt>
+            <dd>Plastic</dd>
+
+            <dt>Lens Color</dt>
+            <dd>Gradient Brown</dd>
+
+            <dt>Silhouette</dt>
+            <dd>Tear Drop</dd>
+
+            <dt>Measurements</dt>
+            <dd>61mm Eye Size, 16mm Bridge, 140mm Temple</dd>
+
+            <dt>Marketing Size</dt>
+            <dd>XL</dd>
+
+            <dt>UV Protection</dt>
+            <dd>100% UV</dd>
+
+          </dl>
+        </section>
+
+        <section class="product-copy">
+
+          <h2>Frequently Asked Questions</h2>
+
+          <button class="faq-question"
+            type="button"
+            aria-expanded="false"
+            aria-controls="faq-one">
+            Are these sunglasses UV protected?
+          </button>
+
+          <div class="faq-answer" id="faq-one" hidden>
+            <p>Yes. The product details list 100% UV protection.</p>
+          </div>
+
+          <button class="faq-question"
+            type="button"
+            aria-expanded="false"
+            aria-controls="faq-two">
+            What material is the frame?
+          </button>
+
+          <div class="faq-answer" id="faq-two" hidden>
+            <p>The frame material is stainless steel.</p>
+          </div>
+
+        </section>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <a class="brand-mark" href="index.html">
+      <img src="images/logo.png" alt="Home" width="42" height="42">
+    </a>
+
+    <nav aria-label="Footer navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html" aria-current="page">Jewelry</a></li>
+        <li><a href="product.html">New</a></li>
+        <li><a href="product.html">Fine Jewelry</a></li>
+        <li><a href="product.html">Sale</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+
+  </footer>
+
 </body>
 </html>

@@ -1,64 +1,110 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Kendra Scott</title>
-    <link rel="icon" href="images/favicon.png">
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Kendra's Eyes</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-        <div class="wrap header-row">
-            <a href="index.html">
-                <img src="images/logo.png" alt="Kendra Scott home"
-                     width="56" height="56">
-            </a>
-            <nav aria-label="Main navigation">
-                <ul class="nav-links">
-                    <li><a href="index.html" aria-current="page">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="product.html">Product</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <main id="main" tabindex="-1">
-        <section class="section wrap columns">
-            <div>
-                <h1>See the world through Kendra’s Eyes</h1>
-                <p>[One line describing the sunglasses collection]</p>
-                <a class="button" href="product.html">View product</a>
-            </div>
-            <img src="images/hero.jpg" width="1200" height="800"
-                 alt="Woman lying on a stone ledge in pink-tinted sunglasses and a green gemstone necklace">
-        </section>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="index.html">
+        <img src="images/logo.png" alt="Kendra's Eyes" width="46" height="46">
+      </a>
 
-        <section class="section wrap">
-            <h2>New Perspectives</h2>
-            <p>[Copy about the newest sunglasses]</p>
-            <a href="about.html">About us</a>
-        </section>
+      <button class="menu-toggle" type="button"
+        aria-expanded="false" aria-controls="main-nav">
+        Menu
+      </button>
 
-        <section class="section wrap">
-            <h2>Shop The Look</h2>
-            <p>[Copy about the styled looks]</p>
-            <a href="product.html">View product details</a>
-        </section>
-    </main>
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="product.html">Jewelry</a></li>
+          <li><a href="product.html">New</a></li>
+          <li><a href="product.html">Fine Jewelry</a></li>
+          <li><a href="product.html">Sale</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <footer class="site-footer">
-        <nav class="wrap" aria-label="Footer navigation">
-            <ul class="nav-links">
-                <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="product.html">Product</a></li>
-            </ul>
-        </nav>
-    </footer>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
-    <script src="js/script.js" defer></script>
+  <main id="main">
+
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="hero-kicker">
+          SEE THE WORLD<br>THROUGH
+        </p>
+        <h1>Kendra's<br>Eyes</h1>
+      </div>
+
+      <img class="hero-photo"
+        src="images/hero.jpg"
+        alt="Model wearing sunglasses and jewelry">
+    </section>
+
+    <section class="section featured-section">
+      <h2>New Perspectives</h2>
+
+      <div class="product-teasers">
+        <a href="product.html">
+          <img src="images/product-1.jpg" alt="Amber sunglasses">
+          <span>Amber Sunglasses</span>
+        </a>
+
+        <a href="product.html">
+          <img src="images/product-2.jpg" alt="Sarah sunglasses">
+          <span>Sarah Sunglasses</span>
+        </a>
+
+        <a href="product.html">
+          <img src="images/product-detail.jpg" alt="Mac sunglasses">
+          <span>Mac Sunglasses</span>
+        </a>
+
+        <a href="product.html">
+          <img src="images/sunglasses-row.jpg" alt="Drew sunglasses">
+          <span>Drew Sunglasses</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section look-section">
+      <h2>Shop The Look</h2>
+
+      <a href="product.html" class="look-link">
+        <img src="images/shop-the-look.jpg"
+          alt="Models wearing statement sunglasses">
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand-mark" href="index.html">
+      <img src="images/logo.png" alt="Home" width="42" height="42">
+    </a>
+
+    <nav aria-label="Footer navigation">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="product.html">Jewelry</a></li>
+        <li><a href="product.html">New</a></li>
+        <li><a href="product.html">Fine Jewelry</a></li>
+        <li><a href="product.html">Sale</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+  </footer>
+
 </body>
 </html>

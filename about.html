@@ -1,79 +1,155 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | Kendra Scott</title>
-    <link rel="icon" href="images/favicon.png">
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | Kendra's Eyes</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-        <div class="wrap header-row">
-            <a href="index.html">
-                <img src="images/logo.png" alt="Kendra Scott home"
-                     width="56" height="56">
-            </a>
-            <nav aria-label="Main navigation">
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html" aria-current="page">About</a></li>
-                    <li><a href="product.html">Product</a></li>
-                </ul>
-            </nav>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="index.html">
+        <img src="images/logo.png" alt="Kendra's Eyes" width="46" height="46">
+      </a>
+
+      <button class="menu-toggle" type="button"
+        aria-expanded="false" aria-controls="main-nav">
+        Menu
+      </button>
+
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">Jewelry</a></li>
+          <li><a href="product.html">New</a></li>
+          <li><a href="product.html">Fine Jewelry</a></li>
+          <li><a href="product.html">Sale</a></li>
+          <li><a href="about.html" aria-current="page">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="about-main">
+
+    <section class="founder-section">
+      <img src="images/about.jpg"
+        alt="Founder portrait"
+        class="founder-photo">
+
+      <blockquote>
+        Creative design can make everyday accessories
+        feel personal, expressive, and meaningful.
+
+        <cite>— Our design philosophy</cite>
+      </blockquote>
+    </section>
+
+    <section class="story-section">
+      <h1>About Our Founder</h1>
+
+      <p>
+        [Add a short, original founder biography here.
+        Include verified dates, milestones, and location details.]
+      </p>
+    </section>
+
+    <section class="story-section impact-section">
+      <h2>Her Impact</h2>
+
+      <p>
+        [Describe the founder's community work and impact
+        in your own words. Verify details and cite sources
+        required by your class.]
+      </p>
+    </section>
+
+    <img src="images/about-gallery.jpg"
+      alt="Photo collage showing moments from the founder's career"
+      class="about-gallery">
+
+    <section class="contact-section">
+
+      <div class="contact-columns">
+
+        <div>
+          <h2>About Us</h2>
+          <a href="#founder">Kendra's Story</a>
+          <a href="#impact">The Foundation</a>
+          <a href="#impact">Careers</a>
+          <a href="#impact">Refer a Friend</a>
         </div>
-    </header>
 
-    <main id="main" tabindex="-1">
-        <section class="section wrap columns">
-            <div>
-                <h1>About Our Founder</h1>
-                <blockquote>
-                    <p>“Fashion is a form of art. The art we create helps us show the world who we are. It’s self-expression and self-love. We want to give that to everyone.”</p>
-                    <footer>—Kendra Scott</footer>
-                </blockquote>
-                <p>In 2002, just three months after her first son was born, Kendra launched her eponymous jewelry line with only $500. Her vibrant personality and unique eye for design captivated Austin businesses and customers alike, paving the way for a billion-dollar lifestyle brand that’s celebrated for its design and material innovation, vibrant use of color, and signature silhouettes. Her company continues to operate out of Austin, Texas, where she resides with her family and many beloved animals.</p>
-            </div>
-            <img src="images/about.jpg" width="900" height="900"
-                 alt="Kendra Scott smiling in a yellow blazer">
-        </section>
+        <div>
+          <h2>Need Help?</h2>
+          <p>(866) 677-7023</p>
+          <p>service@kendrascott.com</p>
+        </div>
 
-        <section class="section wrap">
-            <h2>Her Impact</h2>
-            <p>Driven by a deep-rooted passion for empowering the next generation of leaders, Kendra founded the Kendra Scott Women’s Entrepreneurial Leadership Institute (KS WELI) at The University of Texas at Austin in 2019 to empower women and creatives looking to change the world through entrepreneurship. In 2023, Kendra furthered her commitment to philanthropy by launching the Kendra Scott Foundation within the Kendra Scott business to empower women and youth in the areas of health and wellness, education, and entrepreneurship.</p>
-        </section>
+        <div>
+          <h2>Your Order</h2>
+          <a href="product.html">Order Status</a>
+          <a href="product.html">Buy Online, Pick up in Store</a>
+          <a href="product.html">Shipping & Returns</a>
+          <a href="product.html">Terms & Conditions</a>
+          <a href="product.html">International Orders</a>
+        </div>
 
-        <section class="section wrap">
-            <h2>Join the list</h2>
-            <p>This is a demo form. Nothing is sent or saved.</p>
-            <form id="signup-form">
-                <label for="full-name">Full name</label>
-                <input id="full-name" type="text" autocomplete="name" required>
-                <label for="email">Email</label>
-                <input id="email" type="email" autocomplete="email" required>
-                <label for="interest">Interest</label>
-                <select id="interest" required>
-                    <option value="">Choose one</option>
-                    <option value="sunglasses">Sunglasses</option>
-                    <option value="jewelry">Jewelry</option>
-                </select>
-                <button class="button" type="submit">Join the list</button>
-                <p id="signup-status" role="status"></p>
-            </form>
-        </section>
-    </main>
+      </div>
 
-    <footer class="site-footer">
-        <nav class="wrap" aria-label="Footer navigation">
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" aria-current="page">About</a></li>
-                <li><a href="product.html">Product</a></li>
-            </ul>
-        </nav>
-    </footer>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
-    <script src="js/script.js" defer></script>
+      <h2>Contact Us</h2>
+
+      <form id="signup-form" class="contact-form">
+
+        <label for="full-name">Name</label>
+        <input id="full-name" name="full-name"
+          type="text" autocomplete="name" required>
+
+        <label for="phone">Number</label>
+        <input id="phone" name="phone"
+          type="tel" autocomplete="tel" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email"
+          type="email" autocomplete="email" required>
+
+        <button class="button" type="submit">
+          Submit
+        </button>
+
+        <p id="signup-status"
+          role="status" aria-live="polite"></p>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand-mark" href="index.html">
+      <img src="images/logo.png" alt="Home" width="42" height="42">
+    </a>
+
+    <nav aria-label="Footer navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Jewelry</a></li>
+        <li><a href="product.html">New</a></li>
+        <li><a href="product.html">Fine Jewelry</a></li>
+        <li><a href="product.html">Sale</a></li>
+        <li><a href="about.html" aria-current="page">About Us</a></li>
+      </ul>
+    </nav>
+  </footer>
+
 </body>
 </html>
