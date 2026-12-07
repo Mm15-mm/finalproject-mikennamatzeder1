@@ -145,11 +145,12 @@ main {
   letter-spacing: -.06em;
 }
 
-.hero-photo {
-  width: 100%;
-  height: 440px;
-  object-fit: contain;
-  object-position: center;
+.hero-section {
+  display: grid;
+  grid-template-columns: minmax(230px, .75fr) 1.5fr;
+  align-items: center;
+  gap: 28px;
+  padding: 34px 2%;
 }
 
 /* Sections */
