@@ -193,6 +193,10 @@ main {
   object-fit: contain;
   mix-blend-mode: multiply;
 }
+/* Cora sunglasses size */
+.product-teasers a:first-child img {
+    transform: scale(1.3);
+}
 
 .product-teasers span {
   display: block;
@@ -632,9 +636,4 @@ blockquote cite {
   html {
     scroll-behavior: auto;
   }
-}
-.product-teasers .cora-image {
-    transform: scale(1.4);
-    object-fit: contain;
-    object-position: center;
 }
