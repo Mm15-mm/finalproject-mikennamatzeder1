@@ -12,7 +12,6 @@
   --sans: Inter, Avenir, "Helvetica Neue", Helvetica, Arial, sans-serif;
   --max: 1200px;
   --pad: 32px;
-  /* keeps nav and footer content lined up with the centered page */
   --edge: max(var(--pad), calc((100% - var(--max)) / 2 + var(--pad)));
 }
 
