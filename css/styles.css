@@ -147,10 +147,10 @@ main {
 
 .hero-section {
   display: grid;
-  grid-template-columns: minmax(230px, .75fr) 1.5fr;
+  grid-template-columns: 34% 66%;
   align-items: center;
-  gap: 28px;
-  padding: 34px 2%;
+  gap: 0;
+  padding: 30px 2%;
 }
 
 /* Sections */
