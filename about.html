@@ -1,141 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About Us | Kendra Scott</title>
-  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Kendra Scott</title>
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap header-row">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Kendra Scott home"
+                     width="56" height="56">
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" aria-current="page">About</a></li>
+                    <li><a href="product.html">Product</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-  <nav class="site-nav" aria-label="Main">
-    <a class="logo" href="index.html"><img src="images/logo.svg" alt="Kendra Scott home"></a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="#">Jewelry</a></li>
-      <li><a href="#">New</a></li>
-      <li><a href="#">Fine Jewelry</a></li>
-      <li><a href="#">Sale</a></li>
-      <li><a href="about.html" aria-current="page">About Us</a></li>
-    </ul>
-  </nav>
-
-  <main>
-    <div class="container">
-
-      <section class="founder">
-        <figure class="photo photo-portrait">
-          <img src="images/kendra-portrait.jpg" alt="Kendra Scott smiling in a yellow blazer">
-        </figure>
-        <figure class="quote">
-          <blockquote>
-            <p>“Fashion is a form of art. The art we create helps us show the world who we are. It’s self-expression and self-love. We want to give that to everyone.”</p>
-          </blockquote>
-          <figcaption class="signature">—Kendra Scott</figcaption>
-        </figure>
-      </section>
-
-      <section class="about-text" aria-labelledby="founder-title">
-        <h2 id="founder-title">About Our Founder</h2>
-        <p>In 2002, just three months after her first son was born, Kendra launched her eponymous jewelry line with only $500. Her vibrant personality and unique eye for design captivated Austin businesses and customers alike, paving the way for a billion-dollar lifestyle brand that’s celebrated for its design and material innovation, vibrant use of color, and signature silhouettes. Her company continues to operate out of Austin, Texas, where she resides with her family and many beloved animals.</p>
-      </section>
-
-      <section class="about-text" aria-labelledby="impact-title">
-        <h2 id="impact-title">Her Impact</h2>
-        <p>Driven by a deep-rooted passion for empowering the next generation of leaders, Kendra founded the Kendra Scott Women’s Entrepreneurial Leadership Institute (KS WELI) at The University of Texas at Austin in 2019 to empower women and creatives looking to change the world through entrepreneurship. In 2023, Kendra furthered her commitment to philanthropy by launching the Kendra Scott Foundation within the Kendra Scott business to empower women and youth in the areas of health and wellness, education, and entrepreneurship.</p>
-      </section>
-
-      <div class="photo-strip photo-strip-bw">
-        <figure class="photo photo-strip-item"><img src="images/about-1.jpg" alt="Kendra Scott smiling in front of a store sign"></figure>
-        <figure class="photo photo-strip-item"><img src="images/about-2.jpg" alt="Kendra Scott posing with a young woman"></figure>
-        <figure class="photo photo-strip-item"><img src="images/about-3.jpg" alt="Portrait of Kendra Scott with her chin on her hand"></figure>
-        <figure class="photo photo-strip-item"><img src="images/about-4.jpg" alt="Kendra Scott with her family outdoors"></figure>
-      </div>
-
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-
-      <div class="footer-columns">
-        <section aria-labelledby="footer-about">
-          <h2 id="footer-about">About Us</h2>
-          <ul>
-            <li><a href="#">Kendra’s Story</a></li>
-            <li><a href="#">The Foundation</a></li>
-            <li><a href="#">Careers</a></li>
-            <li><a href="#">Refer a Friend</a></li>
-          </ul>
+    <main id="main" tabindex="-1">
+        <section class="section wrap columns">
+            <div>
+                <h1>About Our Founder</h1>
+                <blockquote>
+                    <p>“Fashion is a form of art. The art we create helps us show the world who we are. It’s self-expression and self-love. We want to give that to everyone.”</p>
+                    <footer>—Kendra Scott</footer>
+                </blockquote>
+                <p>In 2002, just three months after her first son was born, Kendra launched her eponymous jewelry line with only $500. Her vibrant personality and unique eye for design captivated Austin businesses and customers alike, paving the way for a billion-dollar lifestyle brand that’s celebrated for its design and material innovation, vibrant use of color, and signature silhouettes. Her company continues to operate out of Austin, Texas, where she resides with her family and many beloved animals.</p>
+            </div>
+            <img src="images/about.jpg" width="900" height="900"
+                 alt="Kendra Scott smiling in a yellow blazer">
         </section>
-        <section aria-labelledby="footer-help">
-          <h2 id="footer-help">Need Help?</h2>
-          <ul>
-            <li><a href="tel:+18666777023">(866) 677-7023</a></li>
-            <li><a href="mailto:service@kendrascott.com">service@kendrascott.com</a></li>
-          </ul>
+
+        <section class="section wrap">
+            <h2>Her Impact</h2>
+            <p>Driven by a deep-rooted passion for empowering the next generation of leaders, Kendra founded the Kendra Scott Women’s Entrepreneurial Leadership Institute (KS WELI) at The University of Texas at Austin in 2019 to empower women and creatives looking to change the world through entrepreneurship. In 2023, Kendra furthered her commitment to philanthropy by launching the Kendra Scott Foundation within the Kendra Scott business to empower women and youth in the areas of health and wellness, education, and entrepreneurship.</p>
         </section>
-        <section aria-labelledby="footer-order">
-          <h2 id="footer-order">Your Order</h2>
-          <ul>
-            <li><a href="#">Order Status</a></li>
-            <li><a href="#">Buy Online, Pick up in Store</a></li>
-            <li><a href="#">Shipping &amp; Returns</a></li>
-            <li><a href="#">Terms &amp; Conditions</a></li>
-            <li><a href="#">International Orders</a></li>
-            <li><a href="#">Wholesale Inquiries</a></li>
-            <li><a href="#">Corporate Orders</a></li>
-          </ul>
+
+        <section class="section wrap">
+            <h2>Join the list</h2>
+            <p>This is a demo form. Nothing is sent or saved.</p>
+            <form id="signup-form">
+                <label for="full-name">Full name</label>
+                <input id="full-name" type="text" autocomplete="name" required>
+                <label for="email">Email</label>
+                <input id="email" type="email" autocomplete="email" required>
+                <label for="interest">Interest</label>
+                <select id="interest" required>
+                    <option value="">Choose one</option>
+                    <option value="sunglasses">Sunglasses</option>
+                    <option value="jewelry">Jewelry</option>
+                </select>
+                <button class="button" type="submit">Join the list</button>
+                <p id="signup-status" role="status"></p>
+            </form>
         </section>
-      </div>
+    </main>
 
-      <section class="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact Us</h2>
-        <form id="contact-form" class="contact-form" action="#" method="post">
-          <div class="form-row">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" autocomplete="name" required>
-          </div>
-          <div class="form-row">
-            <label for="number">Number:</label>
-            <input type="tel" id="number" name="number" autocomplete="tel" required>
-          </div>
-          <div class="form-row">
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
-          </div>
-          <button type="submit" class="button">Submit</button>
-          <p class="form-status" id="form-status" role="status"></p>
-        </form>
-      </section>
-
-    </div>
-  </footer>
-
-  <nav class="site-nav site-nav-bottom" aria-label="Footer">
-    <a class="logo" href="index.html"><img src="images/logo.png" alt="Kendra Scott home"></a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="#">Jewelry</a></li>
-      <li><a href="#">New</a></li>
-      <li><a href="#">Fine Jewelry</a></li>
-      <li><a href="#">Sale</a></li>
-      <li><a href="about.html" aria-current="page">About Us</a></li>
-    </ul>
-  </nav>
-
-  <script>
-    var form = document.getElementById("contact-form");
-    var formStatus = document.getElementById("form-status");
-
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      var name = document.getElementById("name").value.trim();
-      formStatus.textContent = "Thank you, " + name + ". We got your message and will be in touch.";
-      form.reset();
-    });
-  </script>
-
+    <footer class="site-footer">
+        <nav class="wrap" aria-label="Footer navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" aria-current="page">About</a></li>
+                <li><a href="product.html">Product</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

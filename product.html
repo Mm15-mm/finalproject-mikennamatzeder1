@@ -1,142 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cora Sunglasses | Kendra Scott</title>
-  <link rel="icon" type="image/svg+xml" href="images/logo.png">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product | Kendra Scott</title>
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-  <nav class="site-nav" aria-label="Main">
-    <a class="logo" href="index.html"><img src="images/logo.svg" alt="Kendra Scott home"></a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="#">Jewelry</a></li>
-      <li><a href="#">New</a></li>
-      <li><a href="#">Fine Jewelry</a></li>
-      <li><a href="#">Sale</a></li>
-      <li><a href="about.html">About Us</a></li>
-    </ul>
-  </nav>
-
-  <main>
-    <div class="container">
-      <div class="product-layout">
-
-        <section class="product-info" aria-labelledby="product-name">
-          <h1 id="product-name">Cora Sunglasses</h1>
-          <p class="price">$169.99</p>
-
-          <div class="color-head">
-            <span id="color-label">Color</span>
-            <span>Yellow Gold</span>
-          </div>
-          <div class="swatches" role="radiogroup" aria-labelledby="color-label">
-            <label class="swatch-option">
-              <input type="radio" name="color" value="Blush" data-color="#E8B9AE" checked>
-              <span class="swatch swatch-blush"></span>
-              <span class="sr-only">Blush</span>
-            </label>
-            <label class="swatch-option">
-              <input type="radio" name="color" value="Black" data-color="#000000">
-              <span class="swatch swatch-black"></span>
-              <span class="sr-only">Black</span>
-            </label>
-            <label class="swatch-option">
-              <input type="radio" name="color" value="Brown" data-color="#5A3E33">
-              <span class="swatch swatch-brown"></span>
-              <span class="sr-only">Brown</span>
-            </label>
-          </div>
-
-          <button type="button" class="button add-to-bag">Add to Bag</button>
-          <p class="bag-status" id="bag-status" role="status"></p>
-
-          <h2>Designer’s Notes</h2>
-          <p class="notes">Elegant yet edgy, our Cora sunglasses are ready to be your new go-to navigators. Each temple offers a unique (and oh-so-chic!) take on our Elisa silhouette, showcased in the style of link-and-chain jewelry. Complete with delicately etched metal detailing and gradient-tinted lenses, these shades are sure to have all eyes on you.</p>
-
-          <h2>Details</h2>
-          <dl class="details">
-            <div><dt>Frame Material</dt><dd>Stainless Steel</dd></div>
-            <div><dt>Lens Material</dt><dd>Plastic</dd></div>
-            <div><dt>Lens Color</dt><dd>Gradient Brown</dd></div>
-            <div><dt>Silhouette</dt><dd>Tear Drop</dd></div>
-            <div><dt>Measurements</dt><dd>61mm Eye Size, 16mm Bridge, 140mm Temple</dd></div>
-            <div><dt>Marketing Size</dt><dd>XL</dd></div>
-            <div><dt>UV Protection</dt><dd>100% UV</dd></div>
-          </dl>
-        </section>
-
-        <figure class="shot shot-product"><img src="images/cora-1.jpg" alt="Cora sunglasses, gold aviators with chain-link temples, side view"></figure>
-        <figure class="shot shot-model"><img src="images/cora-model-1.jpg" alt="Woman with her hands near her face wearing Cora sunglasses"></figure>
-        <figure class="shot shot-product"><img src="images/cora-2.jpg" alt="Cora sunglasses, front angle"></figure>
-        <figure class="shot shot-model"><img src="images/cora-model-2.jpg" alt="Woman with short hair wearing Cora sunglasses"></figure>
-        <figure class="shot shot-product"><img src="images/cora-3.jpg" alt="Cora sunglasses, front view"></figure>
-        <figure class="shot shot-model"><img src="images/cora-model-3.jpg" alt="Woman in profile wearing Cora sunglasses"></figure>
-
-      </div>
-    </div>
-
-    <div class="buy-bar">
-      <div class="bar-inner">
-        <img class="bar-thumb" src="images/cora-1.jpg" alt="">
-        <div class="bar-title">
-          <p class="bar-name">Cora Sunglasses</p>
-          <p class="bar-price">$169.99</p>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap header-row">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Kendra Scott home"
+                     width="56" height="56">
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="product.html" aria-current="page">Product</a></li>
+                </ul>
+            </nav>
         </div>
-        <p class="bar-color">Color <span class="bar-swatch" id="bar-swatch"></span></p>
-        <p class="bar-count">In bag: <span id="bag-count">0</span></p>
-        <button type="button" class="button add-to-bag">Add to Bag</button>
-      </div>
-    </div>
-  </main>
+    </header>
 
-  <nav class="site-nav site-nav-bottom" aria-label="Footer">
-    <a class="logo" href="index.html"><img src="images/logo.svg" alt="Kendra Scott home"></a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="#">Jewelry</a></li>
-      <li><a href="#">New</a></li>
-      <li><a href="#">Fine Jewelry</a></li>
-      <li><a href="#">Sale</a></li>
-      <li><a href="about.html">About Us</a></li>
-    </ul>
-  </nav>
+    <main id="main" tabindex="-1">
+        <section class="section wrap columns">
+            <div class="gallery">
+                <img src="images/product-1.jpg" width="900" height="900"
+                     alt="Cora sunglasses, gold aviators with chain-link temples">
+                <img src="images/product-2.jpg" width="900" height="900"
+                     alt="Woman wearing Cora sunglasses">
+            </div>
+            <div>
+                <h1>Cora Sunglasses</h1>
+                <p class="price">$169.99</p>
+                <form id="cart-form">
+                    <label for="quantity">Quantity</label>
+                    <input id="quantity" type="number" value="1" min="1" required>
+                    <button class="button" type="submit">Add to cart</button>
+                    <p id="cart-status" role="status">Demo cart: 0 items</p>
+                </form>
 
-  <script>
-    var bag = 0;
-    var radios = document.querySelectorAll('input[name="color"]');
-    var bagCount = document.getElementById("bag-count");
-    var bagStatus = document.getElementById("bag-status");
-    var barSwatch = document.getElementById("bar-swatch");
+                <section aria-labelledby="details-heading">
+                    <h2 id="details-heading">Product details</h2>
+                    <div class="tab-buttons">
+                        <button type="button" class="tab-button tab-active"
+                                data-tab="overview" aria-controls="overview"
+                                aria-pressed="true">Overview</button>
+                        <button type="button" class="tab-button"
+                                data-tab="features" aria-controls="features"
+                                aria-pressed="false">Features</button>
+                    </div>
+                    <div class="tab-panel" id="overview">
+                        <h3>Designer’s Notes</h3>
+                        <p>Elegant yet edgy, our Cora sunglasses are ready to be your new go-to navigators. Each temple offers a unique (and oh-so-chic!) take on our Elisa silhouette, showcased in the style of link-and-chain jewelry. Complete with delicately etched metal detailing and gradient-tinted lenses, these shades are sure to have all eyes on you.</p>
+                    </div>
+                    <div class="tab-panel" id="features">
+                        <ul>
+                            <li>Frame material: Stainless Steel</li>
+                            <li>Lens material: Plastic</li>
+                            <li>Lens color: Gradient Brown</li>
+                            <li>Silhouette: Tear Drop</li>
+                            <li>Measurements: 61mm Eye Size, 16mm Bridge, 140mm Temple</li>
+                            <li>Marketing size: XL</li>
+                            <li>UV protection: 100% UV</li>
+                        </ul>
+                    </div>
+                </section>
 
-    function selectedColor() {
-      for (var i = 0; i < radios.length; i++) {
-        if (radios[i].checked) { return radios[i]; }
-      }
-      return radios[0];
-    }
+                <section aria-labelledby="faq-heading">
+                    <h2 id="faq-heading">Frequently asked questions</h2>
+                    <button type="button" class="faq-question"
+                            aria-controls="answer-one" aria-expanded="false">
+                        [Question 1]
+                    </button>
+                    <div class="faq-answer" id="answer-one"><p>[Answer 1]</p></div>
+                    <button type="button" class="faq-question"
+                            aria-controls="answer-two" aria-expanded="false">
+                        [Question 2]
+                    </button>
+                    <div class="faq-answer" id="answer-two"><p>[Answer 2]</p></div>
+                </section>
+            </div>
+        </section>
+    </main>
 
-    function syncSwatch() {
-      barSwatch.style.backgroundColor = selectedColor().getAttribute("data-color");
-    }
-
-    radios.forEach(function (radio) {
-      radio.addEventListener("change", syncSwatch);
-    });
-
-    document.querySelectorAll(".add-to-bag").forEach(function (button) {
-      button.addEventListener("click", function () {
-        bag += 1;
-        bagCount.textContent = bag;
-        bagStatus.textContent = "Cora Sunglasses in " + selectedColor().value + " added to your bag. Items in bag: " + bag + ".";
-      });
-    });
-
-    syncSwatch();
-  </script>
-
+    <footer class="site-footer">
+        <nav class="wrap" aria-label="Footer navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html" aria-current="page">Product</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

@@ -1,95 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Kendra Scott</title>
-  <link rel="icon" type="image/svg+xml" href="images/logo.png">
-  <link href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Kendra Scott</title>
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-  <nav class="site-nav" aria-label="Main">
-    <a class="logo" href="index.html"><img src="images/logo.svg" alt="Kendra Scott home"></a>
-    <ul class="nav-links">
-      <li><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="#">Jewelry</a></li>
-      <li><a href="#">New</a></li>
-      <li><a href="#">Fine Jewelry</a></li>
-      <li><a href="#">Sale</a></li>
-      <li><a href="about.html">About Us</a></li>
-    </ul>
-  </nav>
-
-  <main>
-    <div class="container">
-
-      <section class="hero">
-        <h1><span>See the world through</span><em>Kendra’s Eyes</em></h1>
-        <figure class="photo photo-hero">
-          <img src="images/hero.jpg">
-        </figure>
-      </section>
-
-      <section aria-labelledby="new-title">
-        <h2 id="new-title" class="section-title">New Perspectives</h2>
-        <ul class="pick-grid">
-          <li>
-            <a href="product.html">
-              <figure>
-                <img src="images/1.png" alt="Amber Sunglasses">
-                <figcaption>Amber Sunglasses</figcaption>
-              </figure>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap header-row">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Kendra Scott home"
+                     width="56" height="56">
             </a>
-          </li>
-          <li>
-              <figure>
-                <img src="images/sarah.png" alt="Sarah Sunglasses">
-                <figcaption>Sarah Sunglasses</figcaption>
-              </figure>
-            </a>
-          </li>
-          <li>
-              <figure>
-                <img src="images/4-removebg-preview.png" alt="Mac Sunglasses">
-                <figcaption>Mac Sunglasses</figcaption>
-              </figure>
-            </a>
-          </li>
-          <li>
-              <figure>
-                <img src="images/5-removebg-preview.png" alt="Drew Sunglasses">
-                <figcaption>Drew Sunglasses</figcaption>
-              </figure>
-            </a>
-          </li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="look-title">
-        <h2 id="look-title" class="section-title">Shop The Look</h2>
-        <div class="photo-strip">
-          <figure class="photo photo-tall"><img src="images/2.png">
-          <figure class="photo photo-tall"><img src="images/first.png">
-          <figure class="photo photo-tall"><img src="images/4.png">
-          <figure class="photo photo-tall"><img src="images/3.png">
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="product.html">Product</a></li>
+                </ul>
+            </nav>
         </div>
-      </section>
+    </header>
 
-    </div>
-  </main>
+    <main id="main" tabindex="-1">
+        <section class="section wrap columns">
+            <div>
+                <h1>See the world through Kendra’s Eyes</h1>
+                <p>[One line describing the sunglasses collection]</p>
+                <a class="button" href="product.html">View product</a>
+            </div>
+            <img src="images/hero.jpg" width="1200" height="800"
+                 alt="Woman lying on a stone ledge in pink-tinted sunglasses and a green gemstone necklace">
+        </section>
 
-  <nav class="site-nav site-nav-bottom" aria-label="Footer">
-    <a class="logo" href="index.html"><img src="images/logo.png" alt="Kendra Scott home"></a>
-    <ul class="nav-links">
-      <li><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="#">Jewelry</a></li>
-      <li><a href="#">New</a></li>
-      <li><a href="#">Fine Jewelry</a></li>
-      <li><a href="#">Sale</a></li>
-      <li><a href="about.html">About Us</a></li>
-    </ul>
-  </nav>
+        <section class="section wrap">
+            <h2>New Perspectives</h2>
+            <p>[Copy about the newest sunglasses]</p>
+            <a href="about.html">About us</a>
+        </section>
 
+        <section class="section wrap">
+            <h2>Shop The Look</h2>
+            <p>[Copy about the styled looks]</p>
+            <a href="product.html">View product details</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <nav class="wrap" aria-label="Footer navigation">
+            <ul class="nav-links">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html">Product</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
