@@ -3,65 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Your Site Name</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23243A30'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='%23F7E1C3' font-family='Arial' font-weight='bold'%3EY%3C/text%3E%3C/svg%3E">
+  <title>Home | Kendra Scott</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <nav>
-    <a href="index.html" class="logo">Your Site Name</a>
+  <nav class="site-nav" aria-label="Main">
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="Kendra Scott home"></a>
     <ul class="nav-links">
       <li><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="shop.html">Shop</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li class="cart-count">Cart: <span id="cart-count">0</span></li>
+      <li><a href="#">Jewelry</a></li>
+      <li><a href="#">New</a></li>
+      <li><a href="#">Fine Jewelry</a></li>
+      <li><a href="#">Sale</a></li>
+      <li><a href="about.html">About Us</a></li>
     </ul>
   </nav>
 
-  <header class="hero">
-    <div class="hero-text">
-      <p class="hero-label">Short label from your design</p>
-      <h1>Headline from your Figma design</h1>
-      <p>A short paragraph that explains what the site is about. Replace this with the real copy from your design.</p>
-      <p><a href="shop.html" class="button">Shop now</a></p>
-    </div>
-    <div class="hero-side">
-      <div class="hero-photo"></div>
-    </div>
-  </header>
-
   <main>
-    <section class="featured">
-      <h2>Featured product</h2>
-      <div class="product-card">
-        <div class="product-photo"></div>
-        <div class="product-info">
-          <h3>Product name</h3>
-          <p class="price">$25.00</p>
-          <p>One or two lines describing the product.</p>
-          <button type="button" class="button" id="add-to-cart">Add to cart</button>
-          <p class="status" id="cart-status" role="status"></p>
+    <div class="container">
+
+      <section class="hero">
+        <h1><span>See the world through</span><em>Kendra’s Eyes</em></h1>
+        <figure class="photo photo-hero">
+          <img src="images/hero.jpg" alt="Woman lying on a stone ledge in pink-tinted sunglasses and a green gemstone necklace">
+        </figure>
+      </section>
+
+      <section aria-labelledby="new-title">
+        <h2 id="new-title" class="section-title">New Perspectives</h2>
+        <ul class="pick-grid">
+          <li>
+            <a href="product.html">
+              <figure>
+                <img src="images/amber.png" alt="Amber Sunglasses">
+                <figcaption>Amber Sunglasses</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a href="product.html">
+              <figure>
+                <img src="images/sarah.png" alt="Sarah Sunglasses">
+                <figcaption>Sarah Sunglasses</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a href="product.html">
+              <figure>
+                <img src="images/mac.png" alt="Mac Sunglasses">
+                <figcaption>Mac Sunglasses</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a href="product.html">
+              <figure>
+                <img src="images/drew.png" alt="Drew Sunglasses">
+                <figcaption>Drew Sunglasses</figcaption>
+              </figure>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="look-title">
+        <h2 id="look-title" class="section-title">Shop The Look</h2>
+        <div class="photo-strip">
+          <figure class="photo photo-tall"><img src="images/look-1.jpg" alt="Smiling woman with curly hair in brown sunglasses and gold necklaces"></figure>
+          <figure class="photo photo-tall"><img src="images/look-2.jpg" alt="Woman laughing in red sunglasses and an orange jacket"></figure>
+          <figure class="photo photo-tall"><img src="images/look-3.jpg" alt="Smiling woman in aviator sunglasses and a gold collar necklace"></figure>
+          <figure class="photo photo-tall"><img src="images/look-4.jpg" alt="Smiling woman with long blonde hair in patterned sunglasses"></figure>
         </div>
-      </div>
-    </section>
+      </section>
+
+    </div>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Your Site Name</p>
-  </footer>
-
-  <script>
-    var count = 0;
-    var countEl = document.getElementById("cart-count");
-    var statusEl = document.getElementById("cart-status");
-
-    document.getElementById("add-to-cart").addEventListener("click", function () {
-      count += 1;
-      countEl.textContent = count;
-      statusEl.textContent = "Added to cart. You have " + count + " item" + (count === 1 ? "" : "s") + ".";
-    });
-  </script>
+  <nav class="site-nav site-nav-bottom" aria-label="Footer">
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="Kendra Scott home"></a>
+    <ul class="nav-links">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="#">Jewelry</a></li>
+      <li><a href="#">New</a></li>
+      <li><a href="#">Fine Jewelry</a></li>
+      <li><a href="#">Sale</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </nav>
 
 </body>
 </html>
