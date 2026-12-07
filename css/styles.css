@@ -206,6 +206,28 @@ main {
 .look-section {
   padding-bottom: 0;
 }
+/* Shop The Look - Four Even Photos */
+.look-section > div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    width: 100%;
+}
+
+.look-section img {
+    width: 100%;
+    height: 310px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .look-section > div {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
 
 .look-link img {
   width: 100%;
