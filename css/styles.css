@@ -158,7 +158,7 @@ main {
   width: 100%;
   height: 390px;
   object-fit: cover;
-  object-position: center;
+  object-position: 85% center;
 }
 
 /* Sections */
