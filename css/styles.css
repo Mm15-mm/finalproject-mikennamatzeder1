@@ -413,6 +413,10 @@ blockquote cite {
   height: 638px;
 }
 
+.product-gallery img.fill {
+  object-fit: cover;
+}
+
 .product-summary h1 {
   font-size: 2rem;
   font-weight: 400;
