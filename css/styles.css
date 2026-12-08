@@ -270,6 +270,10 @@ main {
     object-fit: cover;
     object-position: bottom;
 }
+.founder-photo {
+    object-fit: cover;
+    object-position: center bottom;
+}
 
 blockquote {
   margin: 0;
